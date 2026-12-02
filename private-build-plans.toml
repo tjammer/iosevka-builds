@@ -5,6 +5,7 @@ serifs = "sans"
 noCvSs = true
 exportGlyphNames = false
 noLigation = true
+buildTextureFeature = true
 
 [buildPlans.Mpluska.variants.design]
 two = "straight-neck-serifless"
