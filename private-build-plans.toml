@@ -5,6 +5,7 @@ serifs = "sans"
 noCvSs = true
 exportGlyphNames = false
 noLigation = true
+buildTextureFeature = true
 
   [buildPlans.IosevkaNeat.variants]
   inherits = "ss15"
@@ -52,3 +53,7 @@ css = "italic"
 shape = 548
 menu = 5
 css = "normal"
+
+[buildPlans.IosevkaNeat.metricOverride]
+cap = 690
+ascender = 690
